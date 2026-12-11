@@ -1,0 +1,1 @@
+[STANDBY] NEW_LOOKUP inline static float4 NewLookup(float2 pTex), template, not macro?
